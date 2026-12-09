@@ -143,9 +143,6 @@ subsystem mi_display
 # socinfo
 /sys/devices/soc0           serial_number            0000    root    root
 
-# Charger
-/sys/class/qcom-battery     input_suspend            0660    system  system
-
 # mius iio devices
 /dev/iio:device*                                        0660   system     system
 /sys/bus/iio/devices/iio:device* buffer/enable                  0600 system system
@@ -154,10 +151,6 @@ subsystem mi_display
 
 # Fingerprint
 /dev/goodix_fp            0660   system     system
-
-# Battery
-/sys/class/qcom-battery     reverse_chg_mode            0644    system  system
-
 
 # Torch control
 /sys/devices/platform/soc/c440000.qcom,spmi/spmi-0/spmi0-02/c440000.qcom,spmi:qcom,pm8350c@2:qcom,flash_led@ee00/leds/led:torch_0 brightness 0660 cameraserver camera
